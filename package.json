@@ -1,0 +1,21 @@
+{
+  "name": "long-polling-demo",
+  "version": "1.0.0",
+  "description": "A simple demonstration of long polling technique in Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "long-polling",
+    "nodejs",
+    "real-time",
+    "http"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
